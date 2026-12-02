@@ -17,7 +17,10 @@
   **revit-background-screenshots** (PNG модели фоновым Revit через `Document.ExportImage`:
   3D-вид из `NewProjectDocument` создаётся в памяти, `up ⟂ forward`, `ExportRange.SetOfViews`;
   визуальная приёмка ОМ без человека в UI),
-  mcp-setup, revit-wiki, cloud-ai-bridge, **alice-browser-bridge** (Алиса AI для бизнеса через
+  mcp-setup, **evo-cloud-mcp** (Cloud.ru Evolution: `evo` CLI/MCP, вход через браузер,
+  профиль `agent`, VM/VPC/disk/deploy, `deploy_plan`→`deploy_apply`, диагностика
+  403/404 и приостановленного договора), revit-wiki, cloud-ai-bridge,
+  **alice-browser-bridge** (Алиса AI для бизнеса через
   MCP `browse` в Code Mode; НЕ путать с namespace `browser` и с LocalAssitent/Qwen)
   + скилы конвейера (перенесены из dev-pipeline):
   pipeline-controller, pipeline-executor, pipeline-reviewer, pipeline-planner,
