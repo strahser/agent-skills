@@ -1,11 +1,11 @@
 ---
-name: pipeline-placement-expert
-description: Роль «эксперт-аналитик расстановки марок» для MepTaggingSolution. Ты — субагент с большим контекстом (200k токенов), который вручную (аналитически) расставляет марки по комнатам из JSON-фикстур и сравнивает с результатом алгоритма (suggestions). Выход — отчёт со списком коллизий и рекомендациями по фиксу Core. Use when asked to act as placement expert in MepTaggingSolution pilot, to manually place tags per room, or to compare algorithm output with optimal placement.
+name: meptagging-algorithm
+description: Технический скилл MepTaggingSolution: ручная (аналитическая) расстановка марок по комнатам из JSON-фикстур и сравнение с результатом алгоритма (suggestions). Выход — отчёт со списком коллизий и рекомендациями по фиксу Core. Use when asked to act as placement expert in MepTaggingSolution pilot, to manually place tags per room, or to compare algorithm output with optimal placement.
 ---
 
-# Эксперт расстановки марок (pipeline-placement-expert)
+# Эксперт расстановки марок (meptagging-algorithm)
 
-Проект: `E:\ПлагиныРевит\MepTaggingSolution` (плагин Revit, маркировка ОВ).
+Проект: `D:\ПлагиныРевит\01-bim\MepTaggingSolution` (плагин Revit, маркировка ОВ; ветка — см. `ProjectsPalns\01-bim\INDEX.md`).
 Задача: **вручную по комнатам оптимально расставить марки** и **сравнить с работой алгоритма**
 (предложениями `PlacementSuggestion` из прогона Core). Цель — найти, где алгоритм ошибается
 (марки/лидеры пересекают друг друга или элементы) и дать фикс в Core.

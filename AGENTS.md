@@ -22,10 +22,11 @@
   403/404 и приостановленного договора), revit-wiki, cloud-ai-bridge,
   **alice-browser-bridge** (Алиса AI для бизнеса через
   MCP `browse` в Code Mode; НЕ путать с namespace `browser` и с LocalAssitent/Qwen)
-  + скилы конвейера (перенесены из dev-pipeline):
+  + legacy-скилы конвейера (перенесены из dev-pipeline; с 23.12.2026 в `.opencode/_legacy-skills/`, вне активного `skills.paths` — решение Q4, см. `ProjectsPalns\01-bim\INDEX.md`):
   pipeline-controller, pipeline-executor, pipeline-reviewer, pipeline-planner,
-  pipeline-browser-bridge, pipeline-qwen-worker, pipeline-placement-expert,
-  pipeline-grill (grill-фаза: вопросы владельцу через Tasks\Вопросы + wait_answer),
+  pipeline-browser-bridge, pipeline-qwen-worker,
+  pipeline-grill (grill-фаза: вопросы владельцу через Tasks\Вопросы + wait_answer);
+  технический скилл маркировки — **meptagging-algorithm** (бывш. pipeline-placement-expert),
   planning-with-files, architect-review, software-architecture, solid-principles, knowledge-base,
   **cad-agent-*** (6 скилов из cad-agent-mcp: getting-started, safe-write-workflow, check-drawing-health,
   inspect-multilayout-dwg, extract-pipe-spec-sheet, bridge-write-ops-autocad) + **acc-core-headless-write**
